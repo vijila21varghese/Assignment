@@ -1,0 +1,10 @@
+let studentname="Vijila";
+let Age = 18;
+const coursename = "Playwright";
+let Studentenrolled = true;
+const listofsubjects=["Javascript","Typescript","Manualtesting"];
+console.log("Student name is ", studentname);
+console.log("Student age is ", Age);
+console.log("Course enrolled for ",coursename);
+console.log("Whether the student is currently enrolled ", Studentenrolled);
+console.log("List of subjects " ,listofsubjects);
